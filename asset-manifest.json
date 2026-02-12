@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/teacher-dashboard-oxfordtn/static/css/main.b190b3f8.css",
-    "main.js": "/teacher-dashboard-oxfordtn/static/js/main.1d3a8941.js",
+    "main.js": "/teacher-dashboard-oxfordtn/static/js/main.77f28579.js",
     "index.html": "/teacher-dashboard-oxfordtn/index.html",
     "main.b190b3f8.css.map": "/teacher-dashboard-oxfordtn/static/css/main.b190b3f8.css.map",
-    "main.1d3a8941.js.map": "/teacher-dashboard-oxfordtn/static/js/main.1d3a8941.js.map"
+    "main.77f28579.js.map": "/teacher-dashboard-oxfordtn/static/js/main.77f28579.js.map"
   },
   "entrypoints": [
     "static/css/main.b190b3f8.css",
-    "static/js/main.1d3a8941.js"
+    "static/js/main.77f28579.js"
   ]
 }
